@@ -1,6 +1,6 @@
 # HomeBrewLiveStreamer
 
-<img src="https://github.com/maxieds/HomeBrewLiveStreamer/blob/master/app/src/main/res/drawable/streaminglogo128.png" width="128" /><img src="https://github.com/maxieds/HomeBrewLiveStreamer/blob/master/app/src/main/res/drawable/streaminglogo32.png" width="128" />
+<img src="https://github.com/maxieds/HomeBrewLiveStreamer/blob/0e852db946253e5e6f8a8bfbe7b409a5f1531a38/app/src/main/res/drawable/featuregraphic1024x500.png"/>
 
 ## Application description
 
